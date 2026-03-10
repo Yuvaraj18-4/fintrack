@@ -1,247 +1,210 @@
-💰 Finance Tracker
+# 💰 FinTrack — Personal Finance Tracker
 
-A modern React-based Personal Finance Management Application that helps users track income and expenses, analyze spending patterns, and monitor their financial health through interactive analytics and budgeting tools.
+A modern **React-based Personal Finance Management Application** that helps users track income and expenses, analyze spending patterns, and monitor their financial health through interactive analytics and budgeting tools.
 
-This project demonstrates clean React architecture, custom hooks, service-layer logic, reusable utilities, and financial data visualization.
+This project demonstrates **clean React architecture, custom hooks, service-layer logic, reusable utilities, and financial data visualization**.
 
-🚀 Features
-Transaction Management
+---
 
-Add new income or expense transactions
+## 🚀 Features
 
-Edit existing transactions
+### Transaction Management
+- Add new **income or expense transactions**
+- Edit existing transactions
+- Delete transactions
+- Real-time updates across the application
 
-Delete transactions
+### Financial Overview Dashboard
+- **Total Income**
+- **Total Expenses**
+- **Current Balance**
+- Visual financial summary
 
-Real-time updates across the application
+### Category-Based Expense Analytics
+- Automatically groups expenses by category
+- Displays spending distribution
+- Helps identify major spending areas
 
-Financial Overview Dashboard
+### Charts & Data Visualization
+- Interactive charts for financial insights
+- Expense category breakdown
+- Visual representation of spending behavior
 
-Total Income
+### Date Range Filtering
+- Filter transactions by **custom date ranges**
+- Combine with search and sorting
+- Enables focused financial analysis
 
-Total Expenses
+### Monthly Budget Tracking
+- Set a **monthly spending budget**
+- Visual progress indicator
+- Warning system when approaching or exceeding budget
 
-Current Balance
+### CSV Export
+- Export transaction data to **CSV**
+- Useful for financial reports or backups
 
-Visual financial summary
+### Authentication & Protected Routes
+- Login system
+- Protected pages to prevent unauthorized access
 
-Category-Based Expense Analytics
+### Persistent Storage
+- Transactions stored using **LocalStorage**
+- Data remains after page refresh
 
-Automatic grouping of expenses by category
+---
 
-Spending distribution insights
+## 🧠 Project Goals
 
-Helps identify major spending areas
+The goal of this project was to build a **real-world finance tracking application** while practicing:
 
-Charts & Data Visualization
+- React component architecture
+- Custom React hooks
+- Service-layer separation
+- Data aggregation
+- Financial analytics
+- UI state management
+- Writing clean and maintainable code
 
-Interactive charts for financial insights
+---
 
-Expense category breakdown
+## 🏗️ Project Architecture
 
-Clear visual representation of spending behavior
-
-Date Range Filtering
-
-Filter transactions by custom date ranges
-
-Combine with search and sorting
-
-Enables focused financial analysis
-
-Monthly Budget Tracking
-
-Set a monthly spending budget
-
-Visual progress indicator
-
-Warning system when approaching or exceeding budget
-
-CSV Export
-
-Export transactions to CSV format
-
-Useful for financial reports or backups
-
-Authentication & Protected Routes
-
-Login authentication system
-
-Protected routes to prevent unauthorized access
-
-Persistent Storage
-
-Transactions stored using LocalStorage
-
-Data remains after page refresh
-
-🧠 Project Goals
-
-The goal of this project was to build a real-world finance tracking application while practicing:
-
-React component architecture
-
-Custom React hooks
-
-Separation of business logic using services
-
-Data aggregation and analytics
-
-Financial data visualization
-
-State management
-
-Writing clean and maintainable code
-
-🏗️ Project Architecture
-
-The project follows a layered architecture to maintain separation of concerns.
-
+The project follows a **layered architecture** to maintain separation of concerns.
 src
- ├── components      # Reusable UI components
- ├── pages           # Application pages/views
- ├── hooks           # Custom React hooks
- ├── services        # Business logic & calculations
- ├── utils           # Helper functions
- ├── tests           # Unit tests
- ├── assets          # Images/icons
- └── App.js
-📦 Core Modules
-Components Layer
+├── components # Reusable UI components
+├── pages # Application views
+├── hooks # Custom React hooks
+├── services # Business logic & calculations
+├── utils # Helper functions
+├── tests # Unit tests
+├── assets # Images / icons
+└── App.js
 
-Responsible for UI rendering and user interaction.
+
+---
+
+## 📦 Core Modules
+
+### Components Layer
+Handles **UI rendering and user interaction**.
 
 Examples:
 
-AddTransaction
+- `AddTransaction`
+- `TransactionList`
+- `TransactionItem`
+- `BudgetProgress`
+- `Chart`
+- `CategoryBreakdown`
+- `DashboardSummary`
 
-TransactionList
+---
 
-TransactionItem
+### Hooks Layer
 
-BudgetProgress
-
-Chart
-
-CategoryBreakdown
-
-DashboardSummary
-
-Hooks Layer
-
-Manages application state and transaction operations.
+Manages **application state and transaction operations**.
 
 Example:
-
 useTransactions.js
 
 Responsibilities:
 
-Managing transaction state
+- Managing transaction state
+- CRUD operations
+- Syncing with LocalStorage
+- Providing reusable logic to components
 
-CRUD operations
+---
 
-Syncing transactions with LocalStorage
+### Services Layer
 
-Providing reusable state logic to components
-
-Services Layer
-
-Handles financial and business logic.
+Handles **financial and business logic**.
 
 Examples:
 
-Calculating total income
+- Calculating total income
+- Calculating total expenses
+- Budget calculations
+- Category analytics
 
-Calculating total expenses
+This keeps **business logic separate from UI components**.
 
-Budget calculations
+---
 
-Category analytics
+### Utilities Layer
 
-This keeps business logic separate from UI components.
+Reusable helper functions such as:
 
-Utilities Layer
+- Date formatting
+- CSV generation
+- Data filtering
+- Sorting helpers
 
-Contains reusable helper functions such as:
+---
 
-Date formatting
+## 📊 Application Workflow
 
-CSV generation
+1. User logs into the application  
+2. User adds income or expense transactions  
+3. Transactions are stored in **LocalStorage**  
+4. Dashboard calculates:
 
-Data filtering
+- Total income
+- Total expenses
+- Balance
+- Category distribution
 
-Sorting helpers
+5. Charts visualize financial data for insights
 
-📊 Application Workflow
+---
 
-1️⃣ User logs into the application
-2️⃣ User adds income or expense transactions
-3️⃣ Transactions are stored in LocalStorage
-4️⃣ Dashboard calculates:
+## 🛠️ Tech Stack
 
-Total income
+### Frontend
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
 
-Total expenses
+### Data Visualization
+- Chart.js / Recharts
 
-Balance
+### State Management
+- React Hooks
 
-Category distribution
+### Storage
+- LocalStorage API
 
-5️⃣ Charts visualize financial data for better insights
+### Development Tools
+- Git
+- GitHub
+- VS Code
 
-🛠️ Tech Stack
-Frontend
+---
 
-React.js
-
-JavaScript (ES6+)
-
-HTML5
-
-CSS3
-
-Data Visualization
-
-Chart.js / Recharts (depending on your implementation)
-
-State Management
-
-React Hooks
-
-Storage
-
-LocalStorage API
-
-Development Tools
-
-Git
-
-GitHub
-
-VS Code
-
-⚙️ Installation & Setup
+## ⚙️ Installation & Setup
 
 Clone the repository:
 
-git clone https://github.com/your-username/finance-tracker.git
+```bash
+git clone https://github.com/Yuvaraj18-4/fintrack.git
 
-Navigate into the project folder:
+Navigate to the project folder:
 
-cd finance-tracker
+cd fintrack
 
 Install dependencies:
 
 npm install
 
-Start the development server:
+Run the development server:
 
-npm start
+npm run dev
 
-Open your browser and visit:
+Open in your browser:
 
-http://localhost:3000
+http://localhost:5173
 📁 Example Transaction Data
 
 Example structure used in the application:
@@ -254,17 +217,17 @@ Example structure used in the application:
   category: "Food",
   date: "2026-03-10"
 }
-📤 CSV Export Example
+📤 CSV Export
 
-Users can export their transaction data to CSV for:
+Users can export transaction data to CSV which can be used for:
 
 Personal finance reports
 
 Backup storage
 
-External analysis in Excel / Google Sheets
+Analysis in Excel or Google Sheets
 
-🔒 Security Considerations
+🔒 Security
 
 Basic authentication for protected pages
 
@@ -274,19 +237,17 @@ Local data storage without external APIs
 
 🧪 Testing
 
-The project includes basic testing for business logic and utilities.
-
-Example test targets:
+The project includes testing for core logic such as:
 
 Transaction calculations
 
-Budget logic
+Budget validation
 
 Category aggregation
 
 📈 Future Improvements
 
-Possible future enhancements:
+Possible enhancements:
 
 Backend integration (Node.js / Firebase)
 
@@ -296,11 +257,11 @@ AI-powered spending insights
 
 Expense prediction using machine learning
 
-Mobile responsive improvements
+Mobile responsiveness improvements
 
-Dark mode
+Dark mode support
 
-Multi-user support
+Multi-user accounts
 
 🤝 Contribution
 
@@ -332,8 +293,5 @@ This project is licensed under the MIT License.
 
 Yuvaraj L
 
-2nd Year Student | Frontend Developer | React Enthusiast
-
-⭐ If you like this project
-
-Give it a star on GitHub to support the project!
+2nd Year Student
+Frontend Developer | React Enthusiast
